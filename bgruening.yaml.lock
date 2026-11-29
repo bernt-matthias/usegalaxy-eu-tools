@@ -78,6 +78,7 @@ tools:
   revisions:
   - 0fd8efad2434
   - 288f703056b0
+  - 4db4d84e2f9a
   - 62f5a8b130db
   tool_panel_section_label: Convert Formats
 - name: hictk
@@ -182,6 +183,7 @@ tools:
   owner: rnateam
   revisions:
   - 10b84b577117
+  - aadbe1067c20
   - f7746d145125
   tool_panel_section_label: Annotation
 - name: blobtoolkit
@@ -221,6 +223,7 @@ tools:
   - cd256484eb1a
   - de24438c9988
   - e27815e82dd4
+  - e3c10e66ef8f
   tool_panel_section_label: Assembly
 - name: instagraal
   owner: bgruening
@@ -1553,12 +1556,14 @@ tools:
 - name: sylph_query
   owner: bgruening
   revisions:
+  - 826ba8a06889
   - d2a4c2cb8779
   tool_panel_section_label: Metagenomic Analysis
 - name: sylph_profile
   owner: bgruening
   revisions:
   - 6c1ac7640090
+  - 6d7b96dcbdab
   tool_panel_section_label: Metagenomic Analysis
 - name: data_manager_sylph_database
   owner: bgruening
